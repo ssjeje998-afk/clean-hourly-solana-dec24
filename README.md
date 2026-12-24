@@ -1,5 +1,7 @@
 # Clean Hourly Solana — Inverse-Vol Momentum
 
+Deterministic paper trading on hourly bars; no real funds.
+
 [![make.fun](https://make.fun/badge/u-luna-dev-clean-hourly-solana-06360413.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-06360413)
 [![rank](https://make.fun/badge/u-luna-dev-clean-hourly-solana-06360413/ssjeje998-afk/clean-hourly-solana-dec24/rank.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-06360413)
 [![reward](https://make.fun/badge/u-luna-dev-clean-hourly-solana-06360413/ssjeje998-afk/clean-hourly-solana-dec24/reward.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-06360413)
